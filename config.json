@@ -1,0 +1,8 @@
+{
+  "flask_file": "flask_app.py",
+  "host": "127.0.0.1",
+  "port": 5000,
+  "debug": false,
+  "venv_python": "venv\\Scripts\\pythonw.exe",
+  "icon": "app.ico"
+}
